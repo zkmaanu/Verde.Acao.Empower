@@ -1,0 +1,83 @@
+*{
+margin: 0; // tira a margem padrao
+padding: 0; //remove o preenchimento padrao
+box-sizing: border-box; //  Respeitar as medidas que eu especificar
+}
+
+body {
+background-color: rgb(67, 133, 64);
+}
+
+header {
+background-color: rgb(91, 207, 137);
+width: 100%; // altura w
+height: 20vh; // altura h
+
+// padding left 50px // move internamente da direita para esquerda
+// padding bottom 50px // move internamente de cima para baixo
+// padding right: 50px; // move internamente da direita para esquerda
+// padding-bottom: 50px; //Move internamente de baixo para cima
+
+// margin-top: 50px; //Move todo o elemento de cima para baixo
+// margin-left: 40px; //Move todo o elemento da esquerda para a direita
+// margin-right: 40px;  //Move todo o elemento da direita para a esquerda
+// margin-bottom:  40px; //Move todo o elemento de baixo para cima
+
+padding-left: 50px;
+padding-bottom: 20px;
+
+h2{
+background-color: rgb(171, 235, 187);
+display: inline-block;
+width: 30%;
+
+}
+
+nav {
+background-color: rgb(255, 255, 255);
+display: inline-block;
+width: 40%;
+text-align: end;
+
+}
+
+a{
+margin-right: 20px;
+text-decoration: none; // tira a decoraçao 
+
+}
+}
+
+.background {
+background-image: url(./assets/background.png );
+height: 80vh;
+background-repeat: no-repeat;
+background-size: cover;
+text-align: center;
+color: #ffffff;
+font-size: 1.5rem;
+}
+
+h1 {
+font-size: 5rem;
+margin-bottom: 15px;
+font-family: "Sansita Swashed", system-ui;
+}
+
+p {
+font-size: 2rem;
+border: none #ffffff;
+width: 50%;
+margin-bottom:20px ;
+margin-left: 400px;
+}
+
+button {
+background-color: #66BB6A;
+        color: #ffffff;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 30px;
+        font-size: 2rem;
+    
+}

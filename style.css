@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(67, 133, 64);
+}
+
+header {
+  background-color: rgb(91, 207, 137);
+  width: 100%;
+  height: 20vh;
+  padding-left: 50px;
+  padding-bottom: 20px;
+}
+header h2 {
+  background-color: rgb(171, 235, 187);
+  display: inline-block;
+  width: 30%;
+}
+header nav {
+  background-color: rgb(255, 255, 255);
+  display: inline-block;
+  width: 40%;
+  text-align: end;
+}
+header a {
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+.background {
+  background-image: url(./assets/background.png);
+  height: 80vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+
+h1 {
+  font-size: 5rem;
+  margin-bottom: 15px;
+  font-family: "Sansita Swashed", system-ui;
+}
+
+p {
+  font-size: 2rem;
+  border: none #ffffff;
+  width: 50%;
+  margin-bottom: 20px;
+  margin-left: 400px;
+}
+
+button {
+  background-color: #66BB6A;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 2rem;
+}/*# sourceMappingURL=style.css.map */
